@@ -1,0 +1,186 @@
+<html> 
+<head> 
+</head> 
+<body> 
+<h1><marquee behavior ="scroll" direction ="up"> DATA WAREHOUSE AND DATA MINING AND DBMS </marquee></h1> 
+<br> 
+<h2> 
+<nav> 
+<a href="#dwh"> DATA WAREHOUSE </a>| 
+<a href="#dwh architecture"> DATA WAREHOUSE ARCHITECTURE </a> | 
+<a href="#olap">  OLAP </a> | 
+<a href="#sp"> SPATIAL DATABASES AND TEXT DATABASES </a> | 
+<a href="#dm">  DATA MINING TYPES </a> | 
+<a href="#outliers">  OUTLIERS ANALYSIS </a> | 
+<a href="#data-discretization">  DATA DISCRETIZATION </a> | 
+<a href="#attributes">  ATTRIBUTES </a> | 
+<a href="#update">  QUERY , UPDATE DRIVEN </a> | 
+<a href="#decision"> DECISION TREE </a> | 
+<a href="#DBMS"> DBMS </a> 
+</nav> 
+</h2> 
+<br><br><br> 
+<section id ="dwh" style ="background-color:LightBlue"> 
+A <a target="_blank"  href="#data warehouse"> data warehouse </a>  or dwh ---- just query and analysis , <br> 
+dwh is essentially  subject oriented – non volatile – integrated – time variant ---<br> 
+ historical data . advocates BI  , some differences between a dwh and OLTP  database as follows:<br> 
+<table width ="60%" border ="1">
+<thead> 
+<tr> 
+<th>  
+Dwh </th><th>	Oltp</th></tr></thead> 
+<tbody> 
+<tr><td> 
+Query , analysis </td><td> 	Transactions processing</td></tr> 
+<tr><td>  
+De normalized tables</td><td>  	Normalized tables</td></tr> 
+<tr><td>  
+Historical  data</td> <td>  	Transient data</td></tr> 
+<tr><td> 
+BI </td><td> 	Index to  transactions processing </td></tr> 
+<tr><td> 
+Slice and dice data </td><td>	Unlike</td></tr> 
+<tr><td>  
+Roll up data , drill down </td><td> 	Unlike</td></tr> 
+<tr><td>  
+Real time , federated , distributed </td><td> 	Data marts , etc </td></tr> 
+<tr><td> 
+Examples ---- Erwin , cognos , power builder , informatica </td><td> 	Examples ---- data marts etc</td></tr> 
+<tr><td>  
+OLAP  based on dwh performs faster data indexing </td><td>	Unlike</td></tr></tbody> 
+</table> 
+<br> 
+<br> 
+<a target="_blank"  href="https://www.geeksforgeeks.org/big-data/data-warehousing/"><img src="https://media.geeksforgeeks.org/wp-content/uploads/20250127161828904427/data_warehouse.webp" alt="h"  width="350"  height="350"></a> 
+<br><br> 
+</section> 
+<br><br> 
+<section id ="dwh architecture" style ="background-color : blue"> 
+<font color ="white"> 
+	A dwh ---- <a target="_blank" href="#3 tier layered architecture">3 tier layered architecture</a> 
+  that has the foll layers ---<br> 
+ bottom layer --- centralized RDBMS  servers and MD DBMS  --- parallel  processing and improved scalability ---<br> 
+ middle layer ---- OLAP  servers ----<br> 
+ top layer --- users programs that interact with OLAP  servers .<br> 
+ 2 – tier dwh architecture , where separation of a physical  abstraction block occurs from   users programs<br><br></font> 
+ 
+<figure> 
+<img src="https://www.researchgate.net/profile/Norshuhada-Shiratuddin-2/publication/275068752/figure/fig1/AS:410693082861570@1474928269794/Data-warehouse-architecture.png" alt="h"  width="350"  height ="350"> 
+<figcaption><a target="_blank"  href="https://www.researchgate.net/figure/Data-warehouse-architecture_fig1_275068752">https://www.researchgate.net/figure/Data-warehouse-architecture_fig1_275068752</a></figcaption> 
+</figure> <br>
+</section> 
+<br><br> 
+<section id="olap"  style ="background-color : white"> 
+	OLAP  --- on –line analytical processing ------ only query and analysis -----perform faster indexing to precomputed <br> 
+   summarized data ----- de normalized tables ---- historical data ---- operational  intelligence<br> 
+ --- slice and dice data--- roll up data , drill down ---- olap servers ----- rolap, molap etc,<br> 
+ rolap more scalable less flexible than molap,  molap where If nos of dimensions of data cubes > 3 are poly cubes and storage<br> 
+ in  array multi – dimensional  storage search engines ,molap less scalable more flexible than rolap,  olap examples --- Erwin  , <br> 
+cognos , power builder , informatica , olap in   conformity of FASMI  principles<br><br> 
+ 
+	Typical OLAP  operations on  multi –dimensional databases include---- <br> 
+<ol type="1"> 
+<li> 
+Roll up <br> 	From  low level --  high level  abstraction In generalization </li> 
+<li> 
+Drill down <br> 	From   high level -- lowlevel  abstraction in specialization </li> 
+<li> 
+Slice and dice data <br> 	Projection operations  on  dimensions of data cubes</li> 
+<li>  
+Pivot data <br> 	Rotate and cross – tabulate data </li> 
+<li> 
+Sort data <br> 	Select nominal attributes </li> 
+</ol> 
+<br> 
+<br> 
+<img src="https://www.cs.umd.edu/projects/hpsl/classes/818s-s98/ppt/olap/img010.GIF" alt="g" width ="350"  height ="350"> 
+<br> 
+</section> 
+<br><br> 
+<section id ="sp"  style ="background-color :LightGrey"> 
+	Spatial databases and text databases--- <br> 
+spatial databases are derived from geo spatial consortium and used to draw 3d geometric   shapes ,<br> 
+ can add onto or modify existing 3d geometric shapes , have observer reference and endowed with 3d spatial  indexes as HH Code and<br> 
+ Z Order . text databases are available in  word documents and text files and respond to Ad Hoc queries<br><br> 
+<a target="_blank"  href="scaler.com/topics/spatial-data-mining/"><img src="https://www.scaler.com/topics/images/spatial-data-mining__thumbnail.webp" alt="g"  width="350"  height ="350"></a> 
+<br> 
+</section> 
+<br><br> 
+<section id="dm"  style ="background-color :white"> 
+	While data mining deals with off line structured  text and numeric data where patterns  matched , web mining deals with online unstructured and semi structured   text and numeric   data where no patterns matched . web usage mining where web data stored  in  web logs ,web content mining that deals with   semi structured hyper link of www and web structure  mining that deals with page layout of www. Challenges in  web mining ---- data segmentation 
+
+Types of data mining 
+
+Association  rule mining <br> 
+	Finds freq patterns and correlated   data and uses support endowed with a support count , confidence<br> 
+ where antecedent foll consequent and generic    measure lift , that finds rule interestingness , 0<lift<1.<br>
+ All strong association  rules are not interesting and correlation does not imply causation. The Apriori property ->  mean <br> 
+of sum of sequential  patterns < sequential  subpatterns . apriori  algorithm uses joi n and prune , where in  join , <br> 
+ link each of k+1 items from  k data to itself , In prune , iterates in  k no of passes <br><br> 
+Classification <br> 
+	Discrete unordered data  causes grouping of similar data . unlike eager type lazy classifiers = unsupervised learning<br> 
+ where target attributes or end result not  explicit . examples of eager classifiers --- decision  trees , Bayesian , <br> 
+examples of lazy classifiers --- clustering , CBR <br><br> 
+Regression <br> 
+	Based on  examples of past . linear regression finds a stline between 1predictor and 1   response variables<br> 
+ and non linear regression finds a quadratic  equation  between 2 or more predictors and 1 response variables <br><br> 
+Clustering <br> 	A hierarchical  data decomposition  can be agglomerative , divisive and k means clustering<br> 
+ that consider only labeled data<br><br> 
+Outliers analysis<br>  	clustering more preferred than regression 
+<br><br> 
+</section> 
+<br><br> 
+<section id ="outliers"  style ="background-color : yellow"> 
+Where the data has outliers decision tree induction is used and binary trees are pruned<br> 
+ to off set this kind of data in pre or post pruning , where in  post pruned trees are a more reliable example . <br> 
+outliers analysis can  include clustering and regression  and clustering   is preferred than regression 
+<br> 
+</section> 
+<br><br> 
+<section id ="data-discretization" style ="background-color :green"> 
+<font color ="white"> 
+deals with a continuous  range of attribute in  split , merge and concept hierarchy that generates a hierarchy of attributes , used in  dimensional  data reduction , in  data  granularity levels 
+<br><br> 
+</font> 
+</section> 
+<br><br> 
+<section id ="attributes"  style ="background-color : black"> 
+<font color ="white"> 
+	Types of attributes <br> 
+a)	 Nominal ---- data order is not imp though imp is difference in  data intervals <br>
+b)	Ordinal --- data order is imp though not imp is difference in data intervals <br> 
+c)	Interval --- imp is data order + difference  in  data intervals <br> 
+d)	Ratio --- imp is data order , difference in  data intervals and a 0.0 where 00 = no data <br><br> 
+</font> 
+<font color ="white"> 
+<a target="_blank"  href="https://www.6sigma.us/six-sigma-in-focus/attribute-data/"><img src="https://www.6sigma.us/wp-content/uploads/2024/05/attributr-data.webp" alt="g"  width="350"  height ="350"></a> 
+</font> 
+<br> 
+</section> 
+<br><br> 
+<section id="update"  style ="background-color : LightGreen"> 
+	Query and update – query --- heterogeneous databases use wrappers and mediators , more costly less scalable .<br><br> 
+ update --- heterogeneous databases instead of wrapers or mediators , data herein stored  In separate warehouse prior to processing ,<br> 
+ more scalable less costly <br><br>
+</section>
+<br><br> 
+<section id="decision"  style ="background-color :white"> 
+	Decision tree based o n ID3 Algorithm finds homogeneous data and entropy finds to what extent data is homogneous . we can find entropy from a freq  table. Info gain   is rel  entropy reduction. We can  construct a decision tree by computing info  gain for each variable summing info gains till a  max  that renders entropy  a min 
+
+<br><br> 
+</section> 
+<br><br><br> 
+<section id ="DBMS"> 
+
+<iframe width ="500" height ="1100" src="https://occult121.github.io/dbms/"></iframe> 
+<br> 
+</section> 
+<br><br> 
+</body> 
+</html> 
+
+
+
+
+ 
+ 
